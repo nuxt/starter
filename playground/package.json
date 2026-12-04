@@ -9,6 +9,6 @@
   },
   "dependencies": {
     "my-module": "file:..",
-    "nuxt": "^4.7.0"
+    "nuxt": "^4.7.1"
   }
 }
