@@ -10,6 +10,7 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "nitro": "^3.0.261103-rc",
     "nuxt": "npm:nuxt-nightly@5x",
     "vue": "^3.5.43",
     "vue-router": "^5.3.1"
